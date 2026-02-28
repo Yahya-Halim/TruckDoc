@@ -1,0 +1,11 @@
+W:\TruckDoc\WpfTruckDoc\DataDomain\bin\Debug\net8.0\DataDomain.dll
+W:\TruckDoc\WpfTruckDoc\DataDomain\bin\Debug\net8.0\DataDomain.deps.json
+W:\TruckDoc\WpfTruckDoc\DataDomain\bin\Debug\net8.0\DataDomain.pdb
+W:\TruckDoc\WpfTruckDoc\DataDomain\obj\Debug\net8.0\DataDomain.GeneratedMSBuildEditorConfig.editorconfig
+W:\TruckDoc\WpfTruckDoc\DataDomain\obj\Debug\net8.0\DataDomain.AssemblyInfoInputs.cache
+W:\TruckDoc\WpfTruckDoc\DataDomain\obj\Debug\net8.0\DataDomain.AssemblyInfo.cs
+W:\TruckDoc\WpfTruckDoc\DataDomain\obj\Debug\net8.0\DataDomain.csproj.CoreCompileInputs.cache
+W:\TruckDoc\WpfTruckDoc\DataDomain\obj\Debug\net8.0\DataDomain.dll
+W:\TruckDoc\WpfTruckDoc\DataDomain\obj\Debug\net8.0\refint\DataDomain.dll
+W:\TruckDoc\WpfTruckDoc\DataDomain\obj\Debug\net8.0\DataDomain.pdb
+W:\TruckDoc\WpfTruckDoc\DataDomain\obj\Debug\net8.0\ref\DataDomain.dll

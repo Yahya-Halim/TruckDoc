@@ -1,0 +1,445 @@
+{
+  "format": 1,
+  "restore": {
+    "W:\\TruckDoc\\WpfTruckDoc\\WpfTruckDoc\\WpfTruckDoc.csproj": {}
+  },
+  "projects": {
+    "W:\\TruckDoc\\WpfTruckDoc\\DataAccessInterface\\DataAccessInterface.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "W:\\TruckDoc\\WpfTruckDoc\\DataAccessInterface\\DataAccessInterface.csproj",
+        "projectName": "DataAccessInterface",
+        "projectPath": "W:\\TruckDoc\\WpfTruckDoc\\DataAccessInterface\\DataAccessInterface.csproj",
+        "packagesPath": "C:\\Users\\yahya\\.nuget\\packages\\",
+        "outputPath": "W:\\TruckDoc\\WpfTruckDoc\\DataAccessInterface\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\yahya\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "W:\\TruckDoc\\WpfTruckDoc\\DataDomain\\DataDomain.csproj": {
+                "projectPath": "W:\\TruckDoc\\WpfTruckDoc\\DataDomain\\DataDomain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.309/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "W:\\TruckDoc\\WpfTruckDoc\\DataAccessLayer\\DataAccessLayer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "W:\\TruckDoc\\WpfTruckDoc\\DataAccessLayer\\DataAccessLayer.csproj",
+        "projectName": "DataAccessLayer",
+        "projectPath": "W:\\TruckDoc\\WpfTruckDoc\\DataAccessLayer\\DataAccessLayer.csproj",
+        "packagesPath": "C:\\Users\\yahya\\.nuget\\packages\\",
+        "outputPath": "W:\\TruckDoc\\WpfTruckDoc\\DataAccessLayer\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\yahya\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "W:\\TruckDoc\\WpfTruckDoc\\DataAccessInterface\\DataAccessInterface.csproj": {
+                "projectPath": "W:\\TruckDoc\\WpfTruckDoc\\DataAccessInterface\\DataAccessInterface.csproj"
+              },
+              "W:\\TruckDoc\\WpfTruckDoc\\DataDomain\\DataDomain.csproj": {
+                "projectPath": "W:\\TruckDoc\\WpfTruckDoc\\DataDomain\\DataDomain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "System.Data.SqlClient": {
+              "target": "Package",
+              "version": "[4.8.6, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.309/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "W:\\TruckDoc\\WpfTruckDoc\\DataDomain\\DataDomain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "W:\\TruckDoc\\WpfTruckDoc\\DataDomain\\DataDomain.csproj",
+        "projectName": "DataDomain",
+        "projectPath": "W:\\TruckDoc\\WpfTruckDoc\\DataDomain\\DataDomain.csproj",
+        "packagesPath": "C:\\Users\\yahya\\.nuget\\packages\\",
+        "outputPath": "W:\\TruckDoc\\WpfTruckDoc\\DataDomain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\yahya\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.309/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "W:\\TruckDoc\\WpfTruckDoc\\LogicLayerInterface\\LogicLayerInterface.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "W:\\TruckDoc\\WpfTruckDoc\\LogicLayerInterface\\LogicLayerInterface.csproj",
+        "projectName": "LogicLayerInterface",
+        "projectPath": "W:\\TruckDoc\\WpfTruckDoc\\LogicLayerInterface\\LogicLayerInterface.csproj",
+        "packagesPath": "C:\\Users\\yahya\\.nuget\\packages\\",
+        "outputPath": "W:\\TruckDoc\\WpfTruckDoc\\LogicLayerInterface\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\yahya\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "W:\\TruckDoc\\WpfTruckDoc\\DataDomain\\DataDomain.csproj": {
+                "projectPath": "W:\\TruckDoc\\WpfTruckDoc\\DataDomain\\DataDomain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.309/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "W:\\TruckDoc\\WpfTruckDoc\\LogicLayer\\LogicLayer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "W:\\TruckDoc\\WpfTruckDoc\\LogicLayer\\LogicLayer.csproj",
+        "projectName": "LogicLayer",
+        "projectPath": "W:\\TruckDoc\\WpfTruckDoc\\LogicLayer\\LogicLayer.csproj",
+        "packagesPath": "C:\\Users\\yahya\\.nuget\\packages\\",
+        "outputPath": "W:\\TruckDoc\\WpfTruckDoc\\LogicLayer\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\yahya\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "W:\\TruckDoc\\WpfTruckDoc\\DataAccessInterface\\DataAccessInterface.csproj": {
+                "projectPath": "W:\\TruckDoc\\WpfTruckDoc\\DataAccessInterface\\DataAccessInterface.csproj"
+              },
+              "W:\\TruckDoc\\WpfTruckDoc\\DataAccessLayer\\DataAccessLayer.csproj": {
+                "projectPath": "W:\\TruckDoc\\WpfTruckDoc\\DataAccessLayer\\DataAccessLayer.csproj"
+              },
+              "W:\\TruckDoc\\WpfTruckDoc\\DataDomain\\DataDomain.csproj": {
+                "projectPath": "W:\\TruckDoc\\WpfTruckDoc\\DataDomain\\DataDomain.csproj"
+              },
+              "W:\\TruckDoc\\WpfTruckDoc\\LogicLayerInterface\\LogicLayerInterface.csproj": {
+                "projectPath": "W:\\TruckDoc\\WpfTruckDoc\\LogicLayerInterface\\LogicLayerInterface.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.309/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "W:\\TruckDoc\\WpfTruckDoc\\WpfTruckDoc\\WpfTruckDoc.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "W:\\TruckDoc\\WpfTruckDoc\\WpfTruckDoc\\WpfTruckDoc.csproj",
+        "projectName": "WpfTruckDoc",
+        "projectPath": "W:\\TruckDoc\\WpfTruckDoc\\WpfTruckDoc\\WpfTruckDoc.csproj",
+        "packagesPath": "C:\\Users\\yahya\\.nuget\\packages\\",
+        "outputPath": "W:\\TruckDoc\\WpfTruckDoc\\WpfTruckDoc\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\yahya\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "W:\\TruckDoc\\WpfTruckDoc\\DataDomain\\DataDomain.csproj": {
+                "projectPath": "W:\\TruckDoc\\WpfTruckDoc\\DataDomain\\DataDomain.csproj"
+              },
+              "W:\\TruckDoc\\WpfTruckDoc\\LogicLayerInterface\\LogicLayerInterface.csproj": {
+                "projectPath": "W:\\TruckDoc\\WpfTruckDoc\\LogicLayerInterface\\LogicLayerInterface.csproj"
+              },
+              "W:\\TruckDoc\\WpfTruckDoc\\LogicLayer\\LogicLayer.csproj": {
+                "projectPath": "W:\\TruckDoc\\WpfTruckDoc\\LogicLayer\\LogicLayer.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.309/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

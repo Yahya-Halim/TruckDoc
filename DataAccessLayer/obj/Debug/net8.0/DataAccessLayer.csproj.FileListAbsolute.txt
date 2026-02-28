@@ -1,0 +1,17 @@
+W:\TruckDoc\WpfTruckDoc\DataAccessLayer\bin\Debug\net8.0\DataAccessLayer.dll
+W:\TruckDoc\WpfTruckDoc\DataAccessLayer\bin\Debug\net8.0\DataAccessLayer.deps.json
+W:\TruckDoc\WpfTruckDoc\DataAccessLayer\bin\Debug\net8.0\DataAccessLayer.pdb
+W:\TruckDoc\WpfTruckDoc\DataAccessLayer\bin\Debug\net8.0\DataAccessInterface.dll
+W:\TruckDoc\WpfTruckDoc\DataAccessLayer\bin\Debug\net8.0\DataDomain.dll
+W:\TruckDoc\WpfTruckDoc\DataAccessLayer\bin\Debug\net8.0\DataAccessInterface.pdb
+W:\TruckDoc\WpfTruckDoc\DataAccessLayer\bin\Debug\net8.0\DataDomain.pdb
+W:\TruckDoc\WpfTruckDoc\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.csproj.AssemblyReference.cache
+W:\TruckDoc\WpfTruckDoc\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+W:\TruckDoc\WpfTruckDoc\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.AssemblyInfoInputs.cache
+W:\TruckDoc\WpfTruckDoc\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.AssemblyInfo.cs
+W:\TruckDoc\WpfTruckDoc\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.csproj.CoreCompileInputs.cache
+W:\TruckDoc\WpfTruckDoc\DataAccessLayer\obj\Debug\net8.0\DataAcce.E67BD773.Up2Date
+W:\TruckDoc\WpfTruckDoc\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.dll
+W:\TruckDoc\WpfTruckDoc\DataAccessLayer\obj\Debug\net8.0\refint\DataAccessLayer.dll
+W:\TruckDoc\WpfTruckDoc\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.pdb
+W:\TruckDoc\WpfTruckDoc\DataAccessLayer\obj\Debug\net8.0\ref\DataAccessLayer.dll

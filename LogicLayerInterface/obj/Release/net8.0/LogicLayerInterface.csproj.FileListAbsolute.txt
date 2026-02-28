@@ -1,0 +1,15 @@
+W:\TruckDoc\WpfTruckDoc\LogicLayerInterface\bin\Release\net8.0\LogicLayerInterface.deps.json
+W:\TruckDoc\WpfTruckDoc\LogicLayerInterface\bin\Release\net8.0\LogicLayerInterface.dll
+W:\TruckDoc\WpfTruckDoc\LogicLayerInterface\bin\Release\net8.0\LogicLayerInterface.pdb
+W:\TruckDoc\WpfTruckDoc\LogicLayerInterface\bin\Release\net8.0\DataDomain.dll
+W:\TruckDoc\WpfTruckDoc\LogicLayerInterface\bin\Release\net8.0\DataDomain.pdb
+W:\TruckDoc\WpfTruckDoc\LogicLayerInterface\obj\Release\net8.0\LogicLayerInterface.csproj.AssemblyReference.cache
+W:\TruckDoc\WpfTruckDoc\LogicLayerInterface\obj\Release\net8.0\LogicLayerInterface.GeneratedMSBuildEditorConfig.editorconfig
+W:\TruckDoc\WpfTruckDoc\LogicLayerInterface\obj\Release\net8.0\LogicLayerInterface.AssemblyInfoInputs.cache
+W:\TruckDoc\WpfTruckDoc\LogicLayerInterface\obj\Release\net8.0\LogicLayerInterface.AssemblyInfo.cs
+W:\TruckDoc\WpfTruckDoc\LogicLayerInterface\obj\Release\net8.0\LogicLayerInterface.csproj.CoreCompileInputs.cache
+W:\TruckDoc\WpfTruckDoc\LogicLayerInterface\obj\Release\net8.0\LogicLay.41B89F52.Up2Date
+W:\TruckDoc\WpfTruckDoc\LogicLayerInterface\obj\Release\net8.0\LogicLayerInterface.dll
+W:\TruckDoc\WpfTruckDoc\LogicLayerInterface\obj\Release\net8.0\refint\LogicLayerInterface.dll
+W:\TruckDoc\WpfTruckDoc\LogicLayerInterface\obj\Release\net8.0\LogicLayerInterface.pdb
+W:\TruckDoc\WpfTruckDoc\LogicLayerInterface\obj\Release\net8.0\ref\LogicLayerInterface.dll

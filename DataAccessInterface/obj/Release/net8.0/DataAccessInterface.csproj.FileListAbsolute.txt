@@ -1,0 +1,15 @@
+W:\TruckDoc\WpfTruckDoc\DataAccessInterface\bin\Release\net8.0\DataAccessInterface.deps.json
+W:\TruckDoc\WpfTruckDoc\DataAccessInterface\bin\Release\net8.0\DataAccessInterface.dll
+W:\TruckDoc\WpfTruckDoc\DataAccessInterface\bin\Release\net8.0\DataAccessInterface.pdb
+W:\TruckDoc\WpfTruckDoc\DataAccessInterface\bin\Release\net8.0\DataDomain.dll
+W:\TruckDoc\WpfTruckDoc\DataAccessInterface\bin\Release\net8.0\DataDomain.pdb
+W:\TruckDoc\WpfTruckDoc\DataAccessInterface\obj\Release\net8.0\DataAccessInterface.csproj.AssemblyReference.cache
+W:\TruckDoc\WpfTruckDoc\DataAccessInterface\obj\Release\net8.0\DataAccessInterface.GeneratedMSBuildEditorConfig.editorconfig
+W:\TruckDoc\WpfTruckDoc\DataAccessInterface\obj\Release\net8.0\DataAccessInterface.AssemblyInfoInputs.cache
+W:\TruckDoc\WpfTruckDoc\DataAccessInterface\obj\Release\net8.0\DataAccessInterface.AssemblyInfo.cs
+W:\TruckDoc\WpfTruckDoc\DataAccessInterface\obj\Release\net8.0\DataAccessInterface.csproj.CoreCompileInputs.cache
+W:\TruckDoc\WpfTruckDoc\DataAccessInterface\obj\Release\net8.0\DataAcce.FAF7AFA6.Up2Date
+W:\TruckDoc\WpfTruckDoc\DataAccessInterface\obj\Release\net8.0\DataAccessInterface.dll
+W:\TruckDoc\WpfTruckDoc\DataAccessInterface\obj\Release\net8.0\refint\DataAccessInterface.dll
+W:\TruckDoc\WpfTruckDoc\DataAccessInterface\obj\Release\net8.0\DataAccessInterface.pdb
+W:\TruckDoc\WpfTruckDoc\DataAccessInterface\obj\Release\net8.0\ref\DataAccessInterface.dll
